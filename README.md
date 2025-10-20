@@ -184,17 +184,17 @@ This third part of the lab is a comprehensive step-by-step guide that will walk 
 ## Summary
 This breakdown provides a step-by-step guide to Build a Serverless Inventory System on AWS from triggering a lambda function with an S3 file upload, to storing a Data File in DynamoDB and finally to sending Alerts When Inventory Is Out of Stock. In this lab, we have used multiple AWS services, such as : 
 
-**- Amazon S3** to store the uploaded file
-**- AWS Lambda** to run the code automatically, process the file and check if stock is 0.
-**- CloudWatch Logs** to show what the code did
-**- IAM** to set up the required permissions
-**- Amazon DynamoDB** to store the inventory data
-**- DynamoDB Streams** to trigger the function when data is added
-**- Amazon SNS** to send alert messages to your email or phone
+- **Amazon S3** to store the uploaded file
+- **AWS Lambda** to run the code automatically, process the file and check if stock is 0.
+- **CloudWatch Logs** to show what the code did
+- **IAM** to set up the required permissions
+- **Amazon DynamoDB** to store the inventory data
+- **DynamoDB Streams** to trigger the function when data is added
+- **Amazon SNS** to send alert messages to your email or phone
 
 This provided an overview of how those services function and work seamlessly together to build a Serverless Inventory System on the Cloud : 
-**- Part I :** From creating the Lambda function that automatically runs whenever a file is uploaded to an S3 bucket. To when the Lambda function will log the event data in order to see it in CloudWatch Logs.
-**- Part II :** from reading the CSV file uploaded to S3 to extracting the values (Store, Item, Count) and saving the data to a DynamoDB table called “Inventory”.
-**- Part III :** From creating a new Lambda function to setting it to run every time new data is added to the DynamoDB table, checking if any item has a stock of 0 and sending an alert by email or text message using SNS (Amazon Simple Notification Service).
+- **Part I :** From creating the Lambda function that automatically runs whenever a file is uploaded to an S3 bucket. To when the Lambda function will log the event data in order to see it in CloudWatch Logs.
+- **Part II :** from reading the CSV file uploaded to S3 to extracting the values (Store, Item, Count) and saving the data to a DynamoDB table called “Inventory”.
+- **Part III :** From creating a new Lambda function to setting it to run every time new data is added to the DynamoDB table, checking if any item has a stock of 0 and sending an alert by email or text message using SNS (Amazon Simple Notification Service).
 
 
