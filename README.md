@@ -14,10 +14,30 @@ This first part of the lab is a comprehensive step-by-step guide that will walk 
 
 **Step 1 : Create an S3 Bucket**
 - Go to the AWS Console and search for S3
+
+<img width="1443" height="583" alt="1" src="https://github.com/user-attachments/assets/8de4b9a5-035d-43f8-9300-f7a26739dbc1" />
+
+
 - Click Create bucket
+
+<img width="1439" height="580" alt="2" src="https://github.com/user-attachments/assets/6d834f93-ee4f-4482-864a-2bb6b8006cc6" />
+
+
 - Name your bucket: **my-inventory-bucket-latefa**
+
+<img width="1426" height="550" alt="3" src="https://github.com/user-attachments/assets/16176682-57d4-4ef0-a80b-451f57af3236" />
+
+
 - Leave the rest of the settings as default
+
+<img width="1426" height="596" alt="4" src="https://github.com/user-attachments/assets/372d8dce-3e01-4bfa-b94f-4e0c391219d6" />
+<img width="1441" height="620" alt="5" src="https://github.com/user-attachments/assets/f511f4d3-a566-4e90-bf22-1f26d8ef4293" />
+<img width="1430" height="439" alt="6" src="https://github.com/user-attachments/assets/034c161b-7007-4890-ba1c-2791322a1197" />
+
+
 - Click Create bucket
+<img width="1448" height="616" alt="7" src="https://github.com/user-attachments/assets/93b64ba6-06c3-432c-a6a2-bc0b059c9da0" />
+
 
 **Step 2 : Create a Lambda Function**
 - Go to the AWS Console and search for Lambda.
