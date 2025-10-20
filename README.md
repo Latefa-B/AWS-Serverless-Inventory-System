@@ -44,15 +44,13 @@ This first part of the lab is a comprehensive step-by-step guide that will walk 
 **Step 5 : Upload the File**
 - Go to your S3 bucket
 - Click Upload → Add files
-- Upload the provided file : test.txt
+- Upload the provided file : **test.txt**
 - Click Upload
 
 **Step 6: View Logs in CloudWatch**
 - Go to AWS Console and search for CloudWatch
 - In the left menu, click Logs → Log groups
 - Find and click on this log group :  **/aws/lambda/ReadFileFromS3**
-- Click the latest log stream
-**Expected output :** You should see the Lambda output and event data details printed.
-
-Delete the existent code and paste a new code :
-Click Deploy
+- Click the latest log stream. **Expected output :** You should see the Lambda output and event data details printed.
+- Delete the existent code and paste a new code :
+- Click Deploy
