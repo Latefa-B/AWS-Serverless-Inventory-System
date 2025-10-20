@@ -38,6 +38,7 @@ This first part of the lab is a comprehensive step-by-step guide that will walk 
 - Click Create bucket
 <img width="1448" height="616" alt="7" src="https://github.com/user-attachments/assets/93b64ba6-06c3-432c-a6a2-bc0b059c9da0" />
 
+---
 
 **Step 2 : Create a Lambda Function**
 - Go to the AWS Console and search for Lambda.
