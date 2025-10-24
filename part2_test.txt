@@ -1,0 +1,8 @@
+Store,Item,Count
+Dallas,Echo Dot,5
+Dallas,Echo Plus,0
+Dallas,Fire TV,9
+Seattle,Echo Show,8
+Seattle,Echo Look,0
+Miami,Kindle,7
+Miami,Fire Stick,15

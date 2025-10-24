@@ -1,0 +1,10 @@
+Store,Item,Count
+NewYork,Echo Dot,10
+NewYork,Fire TV,15
+NewYork,Echo Show,0
+Chicago,Echo Dot,5
+Chicago,Fire Stick,20
+Chicago,Echo Plus,0
+Miami,Echo Show,8
+Miami,Kindle,13
+Miami,Echo Look,0
