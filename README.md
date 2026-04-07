@@ -5,6 +5,9 @@ Building a serverless inventory system on AWS involves creating a fully function
 - **Part II : Store File Data in DynamoDB**
 - **Part III : Send Alerts When Inventory Is Out of Stock**
 
+## Design of the Application’s Architecture on AWS
+<img width="503" height="628" alt="Screenshot 2025-05-08 at 8 06 08 PM" src="https://github.com/user-attachments/assets/5168659e-6a0e-4957-8415-e7d147ed4b69" />
+
 ## Part I : Trigger Lambda with S3 File Upload
 This first part of the lab is a comprehensive step-by-step guide that will walk you through the steps to trigger Lambda with an S3 file upload. The purpose of this part of the lab is to learn how to  : 
 - Create an S3 bucket
